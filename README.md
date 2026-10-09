@@ -1,7 +1,14 @@
 # SP-API Tax Invoicing PII Demo
 
 Companion code for the YouTube video
-**"SP-API Tokens API Explained: How to Access PII Data Legally with Restricted Data Tokens"**.
+**"SP-API PII: Unlock Buyer Details With Restricted Tokens"**.
+
+Full write-up: https://www.databaaba.com/blog/amazon-sp-api-restricted-data-token-pii/
+
+> **As of October 2026:** this demo uses Orders API v0, which Amazon removes on 2027-03-27.
+> Its replacement, Orders API v2026-01-01, returns buyer PII without a Restricted Data Token;
+> your restricted role alone decides what comes back. The RDT flow here still applies to v0
+> and to other restricted operations.
 
 This is the exact script shown on screen in the video. It pulls real
 buyer name + shipping address from Amazon's Selling Partner API using
@@ -125,3 +132,7 @@ If you ever do leak them, rotate immediately:
 Code is provided as-is for educational purposes. Use it with your own
 seller account and your own approved roles. You are responsible for
 your own compliance with Amazon's Data Protection Policy.
+
+---
+Built by [Shahzeb Khan](https://www.databaaba.com/about/) — Amazon SP-API & Ads API developer.
+More guides at [databaaba.com/blog](https://www.databaaba.com/blog/). From real builds, not the docs.
